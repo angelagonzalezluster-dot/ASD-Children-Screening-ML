@@ -155,6 +155,7 @@ Future work could test the approach on an independent dataset, investigate the s
 
 Austin Spoor and Angela Gonzales
 
-Course: CSC 667
+Course: CSC 667/467
 
-Instructor / professor mentor: [Add professor mentor's name]
+Instructor: Dr. Subhajit Chakrabarty
+
